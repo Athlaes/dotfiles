@@ -120,7 +120,7 @@
     "yaml-language-server": {
       "settings": {
         "yaml": {
-          "keyOrdering": true,
+          "keyOrdering": false,
           "format": {
             "singleQuote": false,
           },
