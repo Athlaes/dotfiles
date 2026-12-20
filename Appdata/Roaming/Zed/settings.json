@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "terminal": {
+    "starts_open": true,
+  },
   "git": {
     "diff_base": "head",
   },
@@ -98,6 +101,7 @@
     "tombi": true,
     "toml": true,
     "xml": true,
+    "zed-http": true,
   },
   "lsp": {
     "vtsls": {
