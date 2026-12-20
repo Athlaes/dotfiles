@@ -1,0 +1,68 @@
+{
+  "EditorConfig template": {
+    "prefix": "editorconfig",
+    "description": "Configuration EditorConfig complète",
+    "body": [
+      "root = true",
+      "",
+      "[*]",
+      "charset = utf-8",
+      "end_of_line = lf",
+      "insert_final_newline = true",
+      "trim_trailing_whitespace = true",
+      "max_line_length = 120",
+      "",
+      "$0"
+    ]
+  },
+  "Root": {
+    "prefix": "root",
+    "body": ["root = ${1:true}"],
+    "description": "Définit la racine EditorConfig"
+  },
+  "Section": {
+    "prefix": "section",
+    "body": ["[${1:*}]"],
+    "description": "Ajouter une section"
+  },
+  "Charset": {
+    "prefix": "charset",
+    "body": ["charset = ${1:utf-8}", "$0"],
+    "description": "utf-8, utf-8-bom, latin1, utf-16be, utf-16le"
+  },
+  "End of line": {
+    "prefix": "end_of_line",
+    "body": ["end_of_line = ${1:lf}"],
+    "description": "lf, crlf, cr"
+  },
+  "Indent style": {
+    "prefix": "indent_style",
+    "body": ["indent_style = ${1:space}"],
+    "description": "space, tab"
+  },
+  "Indent size": {
+    "prefix": "indent_size",
+    "body": ["indent_size = ${1:4}"],
+    "description": "Nombre d'espaces ou tab"
+  },
+  "Tab width": {
+    "prefix": "tab_width",
+    "body": ["tab_width = ${1:4}"],
+    "description": "Largeur des tabulations"
+  },
+  "Insert final newline": {
+    "prefix": "insert_final_newline",
+    "body": ["insert_final_newline = ${1:true}"],
+    "description": "true, false"
+  },
+  "Trim trailing whitespace": {
+    "prefix": "trim_trailing_whitespace",
+    "body": ["trim_trailing_whitespace = ${1:true}"],
+    "description": "true, false"
+  },
+  "Max line length": {
+    "prefix": "max_line_length",
+    "body": ["max_line_length = ${1:120}"],
+    "description": "Propriété additionnelle dépendante de l'éditeur"
+  }
+}

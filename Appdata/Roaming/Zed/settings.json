@@ -87,21 +87,21 @@
     "cargo-appraiser": true,
     "catppuccin": true,
     "dockerfile": true,
+    "editorconfig": true,
     "emmet": true,
     "github-actions": true,
     "gitlab-ci-ls": true,
-    "npm-package-json-checker": true,
     "html": true,
+    "http": true,
     "java": true,
     "just": true,
     "material-icon-theme": true,
+    "npm-package-json-checker": true,
     "powershell": true,
     "scss": true,
     "sql": true,
-    "tombi": true,
     "toml": true,
     "xml": true,
-    "zed-http": true,
   },
   "lsp": {
     "vtsls": {
@@ -176,7 +176,7 @@
     },
     "TypeScript": {
       "enable_language_server": true,
-      "language_servers": ["angular", "..."],
+      "language_servers": ["angular", "emmet-language-server", "..."],
     },
   },
 }
